@@ -1,0 +1,2 @@
+Welcome to the FASHION wiki!
+Hi my name is jerome baino im 27 years old an i live in cagayan de oro city.i started to develop my carrer whice is a fashion designer since 2007,an i love so much for bieng fashionate.
